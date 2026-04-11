@@ -7,7 +7,7 @@ In this room you'll learn the about doign arithmetic with Python, Python's diffe
     - [Lesson](sigil-01-numbers-and-arithmetic/lesson.py) file from the video
     - [Sigil](sigil-01-numbers-and-arithmetic/sigil.md) Challenge
     - [Solution](sigil-01-numbers-and-arithmetic/solution.py)
-- Sigil 2: Types and Casting - [Watch the lesson]()
+- Sigil 2: Types and Casting - [Watch the lesson](https://youtu.be/Fkq-i3h4Jcs)
     - [Narrative](sigil-02-types-and-casting/narrative.md)
     - [Lesson](sigil-0-types-and-casting/lesson.py) file from the video
     - [Sigil](sigil-02-types-and-casting/sigil.md) Challenge
