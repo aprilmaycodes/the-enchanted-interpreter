@@ -1,5 +1,5 @@
 # Room 02: Working With Data
-In this room you'll learn the about doign arithmetic with Python, Python's different data types, and how to convert between them.
+In this room you'll learn the about doing arithmetic with Python, Python's different data types, and how to convert between them.
 
 ## Quick Links:
  - Sigil 1: Numbers and Arithmetic - [Watch the lesson](https://youtu.be/_42HCbmEO_s)
